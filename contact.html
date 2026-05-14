@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+         body,html{
+            margin: 0;
+            height: 100%;
+           
+        }
+      
+ 
+        .navbar {
+            /* display: block; */
+            background-color: black;
+            /* text-align: right; */
+            /* height: 40px; */
+            display: flex;;
+            padding: 10px;
+            align-items: center;
+            height: 50px;
+            justify-content: space-between;
+        }
+        
+
+        .name{
+            /* display: flex; */
+            color: white;
+            font-size: 25px;
+            font-weight: bold;
+            margin-left: 50px;
+        
+
+        }
+
+        .na {
+            /* text-align: end;
+             */
+             list-style: none;
+            /* margin-left: 55%; */
+            gap: 15px;
+            display: flex;
+        }
+
+        .navbar a{
+            /* text-align: end; */
+            padding: 10px;
+            text-decoration: none;
+            color: white;
+            font-size: x-large;
+            
+        }
+        .navbar a:hover{
+            background-color: grey;
+            color: black;
+            transition: color 0.3s ease,background-color 0.3s ease;
+        }
+        .navbar a.active{
+            background: white;
+            color: black;
+        }
+         .navbar a:active{
+            background: white;
+            color: black;
+        }
+          .main{
+            background-color: rgba(134, 239, 122, 0.8);
+            /* height: 700px; */
+            background-size: cover;
+            display: flex;
+            height: 100vh;
+            /* display: grid;
+            grid-template-columns: repeat(2,1fr); */
+        }
+        .main h2{
+            text-align: center;
+            font-weight: bold;
+        }
+        .item{
+            margin: 150px auto auto auto;
+            border: 2px solid black;
+            width: 40%;
+            padding: 15px;
+            line-height: 30px;
+            background-color: black;
+            color: white;
+            transition: transform 0.3s ease;
+            display: flex;
+            justify-content: center;
+            border-radius: 5px;
+        }
+        .item a{
+            font-size: 20px;
+        }
+        .item p{
+            font-size: 40px;
+        }
+        .item:hover{
+            transform: scale(1.1);
+        }
+        img{
+            height: 15px;
+        }
+        .sugg{
+            /* background-color: beige; */
+            background-image: url("contact\ form\ bg.jpg");
+            position: relative;
+            width: 500px;
+            height: 400px;
+            margin: 120px auto;
+            line-height: 40px;
+            padding: 20px;
+            border-radius: 5px;
+            transition: transform 0.3s ease;
+        }
+        .sugg::after {
+    content: "";
+    position: absolute;
+    inset: 0;                     /* shorthand for top:0; right:0; bottom:0; left:0 */
+    border-radius: inherit;       /* match parent's rounded corners */
+    background: rgba(255,255,255,0.2); /* change RGBA for fade (white here) */
+    pointer-events: none;         /* allow clicks through overlay */
+}
+
+/* ensure text/content sits above the overlay */
+.sugg > * {
+    position: relative;
+    z-index: 1;
+}
+        .sugg:hover{
+            transform: scale(1.1);
+        }
+        .sugg h2{
+            font-variant: small-caps;
+        }
+        th{
+            text-align: left;
+        }
+        #submit{
+            background-color: black;
+            color: white;
+            height: 30px;
+            width: 80px;
+            font-size: medium;
+            border-radius: 5px;
+        }
+        td a{
+            color: white;
+        }
+        table p{
+            font-variant: small-caps;
+            font-weight: bolder;
+            font-size: medium;
+        }
+        .container{
+            display: block;
+        }
+                @media (max-width:1000px){
+            .container{
+                display: flex;
+                flex-direction: row;
+            }
+                    .navbar{
+                flex-direction: column;
+                padding-bottom: 20px;
+                height: 100vh;
+                width: 150px;
+                flex-shrink: 0;
+            }
+            .name{
+                margin-left:0px;
+            }
+            .item{
+                width: 400px;
+                margin: 15px 25px;
+            }
+           
+            .sugg{
+                margin: 15px 25px;
+                width: 350px;
+            }
+            .na a{
+                width: 100%;
+
+            }
+            .na{
+                flex-direction: column;
+            }
+            .main{
+               flex-direction: column;
+               width: 100%;
+               height: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+      <div class="navbar">
+        <div class="name">
+<p>Firdhous K H</p>
+</div>        <div class="na">
+         <a href="portfolio.html" id="home">Home</a>
+        <a href="/about.html">About</a>
+        <a href="/educatio.html">Education</a>
+        <a href="/skills.html">Skills</a>
+        <a href="/project.html">Projects</a>
+        <a href="/contact.html" class="active">Contact</a>
+        </div>
+    </div>
+    <div class="main">
+        
+          <div class="item">
+            
+                <table>
+                    <tr >
+                        <td colspan="2"><p>contact info</p></td></tr>
+                    <tr>
+                        <td><img src="OIP (1).jpeg" alt=""></td>
+                        <td> <strong> <a href="mailto:khfirdhous@gmail.com">khfirdhous@gmail.com</a></strong></td>
+                    </tr>
+                    <tr>
+                        <td><img src="0-1826_linkedin-icon-hd-png-download.png" alt=""></td>
+                        <td> <strong> <a href="www.linkedin.com/in/firdhous-kh-b2238b314">www.linkedin.com/in/firdhous-kh-b2238b314</a></strong></td>
+                    </tr>
+                    <tr>
+                        <td><img src="githublogo.jpg" alt=""></td>
+                        <td><strong><a href="https://github.com/firdhousfiru">https://github.com/firdhousfiru</a></strong></td>
+                    </tr>
+                    <tr>
+                        <td><img src="phone.jpeg" alt=""></td>
+                        <td><strong><a href="tel:+91 7902289812">+91 7902289812</a></strong></td>
+                    </tr>
+                </table>
+            
+<!--                
+                <strong> Github-</strong>
+                <strong>Phone no-</strong>7902289812
+             -->
+           <!-- <div> <strong>Email </strong>khfirdhous@gmail.com</div>
+            <div><strong>linkedin </strong>www.linkedin.com/in/firdhous-kh-b2238b314</div>
+            <div><strong> Github</strong></div> -->
+
+            
+        </div>
+        <div class="sugg">
+            <form action="">
+                <h2>Contact form</h2>
+                <table>
+                    <tr>
+                        <th><label for="name">Name</label></th>
+                        <td>:</td>
+                        <td><input type="text" name="name" id="name"></td>
+                    </tr>
+                    <tr>
+                    <th><label for="phone">Phone no</label></th>
+                    <td>:</td>
+                    <td><input type="number" id="phone" name="phone"></td>
+                    </tr>
+                    <tr>
+                        <th><label for="email">Email</label></th>
+                        <td>:</td>
+                        <td><input type="email" id="email" name="email"></td>
+                    </tr>
+                    <tr>
+                        <th><label for="suggestions">Any suggestions</label></th>
+                <td>:</td>
+                    
+                        <td><textarea name="suggestions" id="suggestions" cols="22"></textarea></td>
+                    </tr>
+                    <tr>
+                        <th></th>
+                        <td>
+
+                        </td>
+                        <td><input type="submit" value="submit" id="submit"></td>
+                    </tr>
+                </table>
+                </form>
+        </div>
+    </div>
+    </div>
+</body>
+</html>

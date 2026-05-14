@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>   body,html{
+            margin: 0;
+            height: 100%;
+           
+        }
+      
+     
+        .navbar {
+            /* display: block; */
+            background-color: black;
+            /* text-align: right; */
+            /* height: 40px; */
+            display: flex;;
+            padding: 10px;
+            align-items: center;
+            justify-content: space-between;
+            height: 50px;
+        }
+        
+
+        .name{
+            /* display: flex; */
+            color: white;
+            font-size: 25px;
+            font-weight: bold;
+            margin-left: 50px;
+        
+
+        }
+
+        .na {
+            /* text-align: end;
+             */
+             list-style: none;
+            /* margin-left: 55%; */
+            gap: 15px;
+            display: flex;
+        }
+
+        .navbar a{
+            /* text-align: end; */
+            padding: 10px;
+            text-decoration: none;
+            color: white;
+            font-size: x-large;
+            
+        }
+        .navbar a:hover{
+            background-color: grey;
+            color: black;
+            transition: color 0.3s ease,background-color 0.3s ease;
+        }
+        .navbar a.active{
+            background: white;
+            color: black;
+        }
+          .navbar a:active{
+            background: white;
+            color: black;
+        }
+          .main{
+            background-color: rgb(229, 227, 106);
+            background-size: cover;
+            /* height: 700px; */
+            display: flex;
+             min-height: 100vh;
+        }
+        .main h2{
+            text-align: center;
+            font-weight: bold;
+        }
+        .item{
+            border: 2px solid black;
+            border-radius: 4px;
+            padding: 20px;
+            width: 300px;
+            margin: auto;
+            margin-top: 100px;
+            background-color:black;
+            color: white;
+            transition: transform 0.3s ease;
+        }
+        .item p{
+            font-weight: bold;
+            font-size: 20px;
+        }
+        .short{
+            font-size: 20px;
+            font-weight: bold;
+        }
+        .long{
+            font-size: 17px;
+            font-weight: bold;
+        }
+        .item:hover{
+           transform:scale(1.2);
+        }
+        .container{
+            display: block;
+        }
+                @media (max-width:1000px){
+            .container{
+                display: flex;
+                flex-direction: row;
+            }
+                    .navbar{
+                flex-direction: column;
+                padding-bottom: 20px;
+                height: auto;
+                width: 150px;
+                
+            }
+            .name{
+                margin-left: 0px;
+            }
+            .item{
+                width: 300px;
+                margin-left: 20px;
+                margin-right: 20px;
+            }
+            .na{
+                flex-direction: column;
+            }
+            .main{
+                flex-direction: column;
+                /* height: 100vh; */
+                /* width: 100vh; */
+                flex: 1;
+            }
+        }
+        </style>
+</head>
+<body>
+    <div class="container">
+      <div class="navbar">
+        <div class="name">
+<p>Firdhous K H</p>
+</div>        <div class="na">
+             <a href="portfolio.html" id="home">Home</a>
+        <a href="/about.html">About</a>
+        <a href="/educatio.html" class="active">Education</a>
+        <a href="/skills.html">Skills</a>
+        <a href="/project.html">Projects</a>
+        <a href="/contact.html">Contact</a>
+        </div>
+    </div>
+    <div class="main">
+        <div class="item">
+           <p> <span class="short">
+            MCA</span><span class="long">-Master of Computer Application</span></p>
+            <table>
+                <tr>
+                    <td>University</td>
+                    <td>:</td>
+                    <td>KTU University</td>
+                </tr>
+                <tr>
+                    <td>Year of Passing</td>
+                    <td>:</td>
+                    <td>2025</td>
+                </tr>
+            </table>
+        </div>
+        <div class="item">
+            <p >Bsc Computer Science</p>
+            <table>
+                <tr>
+                    <td>University</td>
+                    <td>:</td>
+                    <td>Calicut University</td>
+                </tr>
+                <tr>
+                    <td>Year of Passing</td>
+                    <td>:</td>
+                    <td>2023</td>
+                </tr>
+            </table>
+        </div>
+         <div class="item">
+            <p >Higher Secondary</p>
+            <table>
+                <tr>
+                    <td>School</td>
+                    <td>:</td>
+                    <td>UHSS Mambra</td>
+                </tr>
+                 <tr>
+                    <td>Stream</td>
+                    <td>:</td>
+                    <td>Computer Science</td>
+                </tr>
+                <tr>
+                    <td>Year of Passing</td>
+                    <td>:</td>
+                    <td>2020</td>
+                </tr>
+                
+            </table>
+        </div>
+    </div>
+    </div>
+</body>
+</html>

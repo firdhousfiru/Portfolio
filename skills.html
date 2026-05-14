@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+      
+        html,body{
+            margin: 0;
+            height: 100%;
+        }
+        .main{
+            height: 100vh;
+        }
+      
+
+        .navbar {
+            /* display: block; */
+            background-color: black;
+            /* text-align: right; */
+            /* height: 40px; */
+            display: flex;;
+            padding: 10px;
+            align-items: center;
+            justify-content: space-between;
+            height: 50px;
+        }
+        
+
+        .name{
+            /* display: flex; */
+            color: white;
+            font-size: 25px;
+            font-weight: bold;
+            margin-left: 50px;
+        
+
+        }
+
+        .na {
+            /* text-align: end;
+             */
+             list-style: none;
+            /* margin-left: 55%; */
+            gap: 15px;
+            display: flex;
+        }
+
+        .navbar a{
+            /* text-align: end; */
+            padding: 10px;
+            text-decoration: none;
+            color: white;
+            font-size:x-large;
+           
+            
+        }
+        .navbar a.active{
+            background: white;
+            color: black;
+        }
+        .navbar a:hover{
+            background-color: grey;
+            color: black;
+            transition: color 0.3s ease,background-color 0.3s ease;
+        }
+          .navbar a:active{
+            background: white;
+            color: black;
+        }
+   .main{
+    background-color: antiquewhite;
+    background-size: cover;
+    display: flex;
+    /* align-items: center; */
+    justify-content: center;
+   }
+   .box{
+    display: flex;
+    flex-wrap: wrap;
+    /* display: grid;
+    grid-template-columns: repeat(4,auto); */
+    justify-content: center;
+    gap: 20px;
+    margin-top: 100px;
+   }
+   .item{
+    background-color: rgb(255, 255, 255);
+    color: white;
+    display:flex;
+    width: 150px;
+   justify-content: center;
+   align-items: center;
+    margin: 10px 30px 10px 30px;
+    height: 100px;
+    font-size: x-large;
+    border-radius: 5px;
+    transition: transform 0.3s ease;
+   }
+   .item:hover{
+    transform: scale(1.2);
+   }
+   img{
+    height:60px ;
+   }
+   .container{
+    display: block;
+   }
+           @media (max-width:1000px){
+            .container{
+                display: flex;
+                flex-direction: row;
+            }
+            .name{
+                margin-left: 0px;
+            }
+            .navbar{
+                flex-direction: column;
+                /* padding-bottom: 20px; */
+                height: 100vh;
+                width: 150px;
+                flex-shrink: 0;
+            }
+            
+            .na{
+                flex-direction: column;
+            }
+            .na a{
+                width: 100%;
+
+            }
+            .main{
+                flex-direction: column;
+                min-height: 100vh;
+
+            }
+        }
+      
+    
+    </style>
+</head>
+<body>
+    <div class="container">
+       <div class="navbar">
+        <div class="name">
+<p>Firdhous K H</p>
+</div>        <div class="na">
+             <a href="portfolio.html" id="home">Home</a>
+        <a href="/about.html">About</a>
+        <a href="/educatio.html">Education</a>
+        <a href="/skills.html" class="active">Skills</a>
+        <a href="/project.html">Projects</a>
+        <a href="/contact.html">Contact</a>
+        </div>
+    </div>
+    <div class="main">
+        <div class="box">
+            <div class="item"><img src="java.png" alt=""></div>
+            <div class="item"><img src="images.png" alt=""></div>
+            <div class="item"><img src="mysql.png" alt=""></div>
+            <div class="item"><img src="c2.webp" alt=""></div>
+            <div class="item"><img src="html.png" alt=""></div>
+            <div class="item"><img src="css.png" alt=""></div>
+            <div class="item"><img src="react.webp" alt=""></div>
+            <div class="item"><img src="js.png" alt=""></div>
+            <div class="item"><img src="django.jpg" alt=""></div>
+            <!-- <div class="item"></div> -->
+        </div>
+    </div>
+    </div>
+</body>
+</html>

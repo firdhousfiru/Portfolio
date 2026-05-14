@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+           body,html{
+            margin: 0;
+            height: 100%;
+           
+        }
+      
+       
+        .navbar {
+            /* display: block; */
+            background-color: black;
+            /* text-align: right; */
+            /* height: 40px; */
+            display: flex;;
+            padding: 10px;
+            height: 50px;
+            align-items: center;
+            justify-content: space-between;
+        }
+        
+
+        .name{
+            /* display: flex; */
+            color: white;
+            font-size: 25px;
+            font-weight: bold;
+            margin-left: 50px;
+        
+
+        }
+
+        .na {
+            /* text-align: end;
+             */
+             list-style: none;
+            /* margin-left: 55%; */
+            gap: 15px;
+            display: flex;
+        }
+
+        .navbar a{
+            /* text-align: end; */
+            padding: 10px;
+            text-decoration: none;
+            color: white;
+            font-size:x-large;
+            
+        }
+        .navbar a:hover{
+            background-color: grey;
+            color: black;
+           transition: color 0.3s ease,background-color 0.3s ease;
+        }
+        .navbar a.active{
+            background: white;
+            color: black;
+        }
+         .navbar a:active{
+            background: white;
+            color: black;
+        }
+        .main{
+             display: flex;
+             /* grid-template-columns: repeat(3,auto); */
+            background-color: rgb(235, 108, 216,0.5);
+            background-size: cover;
+            /* height: 700px; */
+            padding: 20px;
+            /* display: flex; */
+             min-height: 100vh;
+        }
+         .item{
+            border: 2px solid black;
+            border-radius: 4px;
+            
+            padding: 10px;
+            width: 30%;
+            height: 400px;
+            margin: auto;
+            margin-top: 70px;
+            background-color: black;
+            color: white;
+        }
+        .heading{
+            font-weight: bold;
+            font-size: 30px;
+            display: flex;
+            justify-content: center;
+            margin-bottom: 10px;
+        }
+      button{
+        background-color: rgba(245, 245, 220, 0.941);
+        width: 100px;
+        height: 40px;
+        font-size: medium;
+        font-weight: bold;
+        margin:10px auto 10% 40%;
+        border-radius: 5px;
+        transition: transform 0.3s ease;
+      }
+      button:hover{
+        transform: scale(1.2);
+      }
+    .item p{
+        padding: 10px;
+    }
+    .item img{
+        height: 150px;
+        display: block;
+       margin: 0 auto;
+        
+    }
+    .container{
+        display: block;
+    }
+            @media (max-width:1000px){
+                .container{
+                    display: flex;
+                    flex-direction: row;
+                }
+                .name{
+                    margin-left: 0px;
+                }
+            .navbar{
+                flex-direction: column;
+                 padding-bottom: 20px;
+                 width: 150px;
+                height: 100vh;
+                flex-shrink: 0;
+            }
+            .item{
+                width: 500px;
+                height: 400px;
+                margin: 5px 5px;
+            }
+            .na{
+                flex-direction: column;
+            }
+            .na a{
+                width: 100%;
+                display: block;
+            }
+            .main{
+                flex-direction: column;
+                /* background-size: cover; */
+                flex: 1;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+       <div class="navbar">
+               <div class="name">
+<p>Firdhous K H</p>
+</div>
+        <div class="na">
+             <a href="portfolio.html" id="home">Home</a>
+        <a href="/about.html">About</a>
+        <a href="/educatio.html">Education</a>
+        <a href="/skills.html">Skills</a>
+        <a href="/project.html" class="active">Projects</a>
+        <a href="/contact.html">Contact</a>
+        </div>
+    </div>
+    <div class="main">
+        <div class="item">
+            <div class="heading"><strong>Job Insight</strong></div>
+            <img src="job.jpeg" alt="">
+            <p>It's an Al-powered job assistance platform with real-time job extraction, ATS resume analysis, chatbot support, and automated email generation.
+            </p>
+              <a href="">
+            <button>Click Here</button>
+            </a>
+                </div>
+            <div class="item">
+                <div class="heading">
+            <strong>Musjid Management </strong></div>
+            <img src="musjid.png" alt="">
+            <p>Developed a web application for a mosque to provide users with easy access to prayer timings, events, and community services. The platform enables members to stay informed and utilize mosque resources efficiently.</p>
+            <a href="https://github.com/firdhousfiru/musjid">
+            <button>Click Here</button>
+        </a>
+        </div>  
+             
+        </div>
+       </div>
+    </div>
+</body>
+</html>

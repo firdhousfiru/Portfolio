@@ -1,0 +1,777 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- SEO Optimization -->
+    <title>Firdhous K H | Full Stack Developer & MCA Graduate Portfolio</title>
+    <meta name="description"
+        content="Professional portfolio of Firdhous K H, an MCA graduate and Full Stack Developer specializing in Python, Django, FastAPI, React, and databases. Explore projects, experience, and certifications.">
+    <meta name="keywords"
+        content="Firdhous K H, Full Stack Developer, Python Developer, Django, FastAPI, React, MCA Graduate, Software Engineer, Portfolio, Angamaly, Kochi">
+    <meta name="author" content="Firdhous K H">
+
+    <!-- Open Graph / Social Sharing -->
+    <meta property="og:title" content="Firdhous K H | Full Stack Developer Portfolio">
+    <meta property="og:description"
+        content="Discover the software engineering projects and technical expertise of Firdhous K H.">
+    <meta property="og:type" content="website">
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ==========================================
+       HEADER & NAVIGATION
+       ========================================== -->
+    <header id="header">
+        <div class="container">
+            <a href="#home" class="logo">
+                Firdhous<span> K H</span>
+            </a>
+
+            <button class="hamburger" aria-label="Toggle Menu" id="hamburger-menu-btn">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <nav>
+                <ul class="nav-links" id="navbar-links-list">
+                    <li><a href="#home" class="active" id="nav-home">Home</a></li>
+                    <li><a href="#about" id="nav-about">About</a></li>
+                    <li><a href="#experience" id="nav-experience">Experience</a></li>
+                    <li><a href="#skills" id="nav-skills">Skills</a></li>
+                    <li><a href="#projects" id="nav-projects">Projects</a></li>
+                    <li><a href="#contact" id="nav-contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ==========================================
+       HERO SECTION
+       ========================================== -->
+    <section id="home" class="hero">
+        <canvas id="particle-canvas"></canvas>
+        <div class="hero-blob"></div>
+        <div class="container">
+            <div class="hero-grid">
+                <div class="hero-content">
+                    <div class="hero-tagline">
+                        <i data-lucide="sparkles"></i> Open For Opportunities
+                    </div>
+                    <h1>Hii, I am <br><span class="text-gradient">Firdhous K H</span></h1>
+                    <div class="hero-subtitle">
+                        <span>MCA Graduate</span>
+                        <span style="color: var(--text-muted)">|</span>
+                        <span class="text-gradient-cyan">Full Stack Developer</span>
+                    </div>
+                    <p class="hero-bio">
+                        A motivated and detail-oriented software engineer with hands-on experience in building scalable
+                        backend APIs, web applications, and interactive user interfaces.
+                    </p>
+                    <div class="hero-ctas">
+                        <a href="#projects" class="btn btn-primary" id="cta-view-work">
+                            View My Work <i data-lucide="arrow-right"></i>
+                        </a>
+                        <a href="#contact" class="btn btn-secondary" id="cta-contact-me">
+                            Contact Me
+                        </a>
+                    </div>
+                </div>
+
+                <div class="hero-image-wrapper">
+                    <div class="hero-image-container">
+                        <img src="profile.jpg" alt="Firdhous K H Profile Photo">
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <a href="#about" class="scroll-down" aria-label="Scroll to About Section" id="scroll-to-about-btn">
+            <span>Scroll Down</span>
+            <div class="scroll-down-mouse"></div>
+        </a>
+    </section>
+
+    <!-- ==========================================
+       ABOUT SECTION
+       ========================================== -->
+    <section id="about">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2>About Me</h2>
+                <p>My career objectives, quick stats, and background details</p>
+            </div>
+
+            <div class="about-grid">
+                <div class="about-card reveal-left">
+                    <div class="about-badge">
+                        <i data-lucide="terminal"></i>
+                    </div>
+                    <h3>Firdhous K H</h3>
+                    <p>Software Developer</p>
+
+                    <div class="quick-stats">
+                        <div class="stat-item">
+                            <h4>3+</h4>
+                            <p>Key Projects</p>
+                        </div>
+                        <div class="stat-item">
+                            <h4>MCA</h4>
+                            <p>Education Level</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="about-info reveal-right">
+                    <h3>Professional Summary</h3>
+                    <p class="about-bio">
+                        Motivated and detail-oriented MCA graduate with hands-on experience in Python backend
+                        development, FastAPI, and web application development. Skilled in building REST APIs, database
+                        management using PostgreSQL, and developing scalable backend systems. Familiar with
+                        authentication systems, API integration, deployment workflows, and Git/GitHub version control. A
+                        self-driven team player seeking an opportunity to work in a challenging software development
+                        environment to prove my skills and contribute to organization growth.
+                    </p>
+
+                    <div class="about-details">
+                        <div class="about-detail-item">
+                            <div class="about-detail-icon"><i data-lucide="map-pin"></i></div>
+                            <div class="about-detail-text">
+                                <p>Location</p>
+                                <span>Angamaly, Kerala, India</span>
+                            </div>
+                        </div>
+                        <div class="about-detail-item">
+                            <div class="about-detail-icon"><i data-lucide="mail"></i></div>
+                            <div class="about-detail-text">
+                                <p>Email</p>
+                                <span>khfirdhous@gmail.com</span>
+                            </div>
+                        </div>
+                        <div class="about-detail-item">
+                            <div class="about-detail-icon"><i data-lucide="phone"></i></div>
+                            <div class="about-detail-text">
+                                <p>Phone</p>
+                                <span>+91 7902 28 9812</span>
+                            </div>
+                        </div>
+                        <div class="about-detail-item">
+                            <div class="about-detail-icon"><i data-lucide="graduation-cap"></i></div>
+                            <div class="about-detail-text">
+                                <p>Degree</p>
+                                <span>Master of Computer Application</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="about-meta">
+                        <div>
+                            <h4><i data-lucide="languages"></i> Languages</h4>
+                            <div class="lang-grid">
+                                <span class="lang-tag">English (Professional)</span>
+                                <span class="lang-tag">Malayalam (Native)</span>
+                                <span class="lang-tag">Hindi (Conversational)</span>
+                                <span class="lang-tag">Arabic (Basics)</span>
+                            </div>
+                        </div>
+
+                        <div>
+                            <h4><i data-lucide="award"></i> Activities</h4>
+                            <ul class="extra-list">
+                                <li><i data-lucide="check"></i> Volunteered with Red Cross in community service</li>
+                                <li><i data-lucide="check"></i> College-level NSS Volunteer</li>
+                                <li><i data-lucide="check"></i> Awarded Kalaprathibha at Al-Azhar Central School</li>
+                                <li><i data-lucide="check"></i> State-level Vattapaatu Competition participant</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+       EXPERIENCE & EDUCATION SECTION
+       ========================================== -->
+    <section id="experience" style="background: rgba(255, 255, 255, 0.01);">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2>Journey</h2>
+                <p>My professional experience and academic foundation</p>
+            </div>
+
+            <div class="experience-education-container">
+                <!-- Professional Experience Column -->
+                <div class="timeline-column reveal-left">
+                    <h3><i data-lucide="briefcase"></i> Experience</h3>
+                    <div class="timeline">
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <span class="timeline-date">Oct 2025 - Apr 2026</span>
+                            <div class="timeline-content">
+                                <h4 class="timeline-title">Python Django Full Stack Developer</h4>
+                                <div class="timeline-org">Arcraft Infotech, Kochi</div>
+                                <div class="timeline-description">
+                                    <ul>
+                                        <li>Developed and maintained Django web applications.</li>
+                                        <li>Designed robust relational databases and integrated front-end templates.
+                                        </li>
+                                        <li>Collaborated with teams to implement business requirements.</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <span class="timeline-date">Jul 2025 - Oct 2025</span>
+                            <div class="timeline-content">
+                                <h4 class="timeline-title">Computer Programmer</h4>
+                                <div class="timeline-org">College of Applied Science, Puthenvelikkara</div>
+                                <div class="timeline-description">
+                                    <ul>
+                                        <li>Managed database systems and maintained internal college modules.</li>
+                                        <li>Assisted in code deployments and operational system programming.</li>
+                                        <li>Troubleshoot script issues and optimized database queries.</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Education Column -->
+                <div class="timeline-column reveal-right">
+                    <h3><i data-lucide="graduation-cap"></i> Education</h3>
+                    <div class="timeline">
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <span class="timeline-date">2023 - 2025</span>
+                            <div class="timeline-content">
+                                <h4 class="timeline-title">Post Graduate Degree (MCA)</h4>
+                                <div class="timeline-org">KTU University</div>
+                                <p class="timeline-description">
+                                    Master of Computer Application. Built an advanced foundation in systems
+                                    architecture, advanced database design, and software engineering principles.
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <span class="timeline-date">2022 - 2023</span>
+                            <div class="timeline-content">
+                                <h4 class="timeline-title">Under Graduate Degree (BSc Computer Science)</h4>
+                                <div class="timeline-org">Calicut University</div>
+                                <p class="timeline-description">
+                                    BSc in Computer Science. Studied programming fundamentals, object-oriented concepts,
+                                    algorithms, data structures, and computer networks.
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <span class="timeline-date">2018 - 2020</span>
+                            <div class="timeline-content">
+                                <h4 class="timeline-title">Higher Secondary</h4>
+                                <div class="timeline-org">UHSS Mambra</div>
+                                <p class="timeline-description">
+                                    Computer Science stream. Built core logic concepts and introductory programming
+                                    principles in C++ and basic database scripting.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+       SKILLS SECTION
+       ========================================== -->
+    <section id="skills">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2>Technical Skills</h2>
+                <p>Categorized skill sets across various layers of software development</p>
+            </div>
+
+            <!-- Skill Tabs Navigation -->
+            <div class="skills-tabs reveal">
+                <button class="tab-btn active" data-tab="all" id="skill-tab-all">All Skills</button>
+                <button class="tab-btn" data-tab="frontend" id="skill-tab-frontend">Frontend</button>
+                <button class="tab-btn" data-tab="backend" id="skill-tab-backend">Backend</button>
+                <button class="tab-btn" data-tab="database" id="skill-tab-database">Database</button>
+                <button class="tab-btn" data-tab="languages" id="skill-tab-languages">Languages</button>
+                <button class="tab-btn" data-tab="tools" id="skill-tab-tools">Tools & Tech</button>
+            </div>
+
+            <div class="skills-grid reveal">
+                <!-- Programming Languages -->
+                <div class="skill-card" data-category="languages">
+                    <div class="skill-icon-wrapper">
+                        <img src="python.jpeg" alt="Python logo">
+                    </div>
+                    <span>Python</span>
+                </div>
+
+                <div class="skill-card" data-category="languages">
+                    <div class="skill-icon-wrapper">
+                        <img src="java.png" alt="Java logo">
+                    </div>
+                    <span>Java</span>
+                </div>
+
+                <div class="skill-card" data-category="languages">
+                    <div class="skill-icon-wrapper">
+                        <img src="js.png" alt="JavaScript logo">
+                    </div>
+                    <span>JavaScript</span>
+                </div>
+
+                <div class="skill-card" data-category="languages">
+                    <div class="skill-icon-wrapper">
+                        <img src="c2.webp" alt="C/C++ logo">
+                    </div>
+                    <span>C / C++</span>
+                </div>
+
+                <div class="skill-card" data-category="languages">
+                    <div class="skill-icon-wrapper">
+                        <img src="sql.png" alt="SQL logo">
+                    </div>
+                    <span>SQL</span>
+                </div>
+
+                <!-- Frontend -->
+                <div class="skill-card" data-category="frontend">
+                    <div class="skill-icon-wrapper">
+                        <img src="react.webp" alt="React logo">
+                    </div>
+                    <span>React</span>
+                </div>
+
+                <div class="skill-card" data-category="frontend">
+                    <div class="skill-icon-wrapper">
+                        <img src="html.png" alt="HTML logo">
+                    </div>
+                    <span>HTML5</span>
+                </div>
+
+                <div class="skill-card" data-category="frontend">
+                    <div class="skill-icon-wrapper">
+                        <img src="css.png" alt="CSS logo">
+                    </div>
+                    <span>CSS3</span>
+                </div>
+
+                <div class="skill-card" data-category="frontend">
+                    <div class="skill-icon-wrapper">
+                        <i data-lucide="layout" class="skill-icon-fallback" style="color: #7952b3"></i>
+                    </div>
+                    <span>Bootstrap</span>
+                </div>
+
+                <!-- Backend -->
+                <div class="skill-card" data-category="backend">
+                    <div class="skill-icon-wrapper">
+                        <img src="django.jpg" alt="Django logo">
+                    </div>
+                    <span>Django</span>
+                </div>
+
+                <div class="skill-card" data-category="backend">
+                    <div class="skill-icon-wrapper">
+                        <i data-lucide="zap" class="skill-icon-fallback" style="color: #009688"></i>
+                    </div>
+                    <span>FastAPI</span>
+                </div>
+
+                <div class="skill-card" data-category="backend">
+                    <div class="skill-icon-wrapper">
+                        <i data-lucide="server" class="skill-icon-fallback" style="color: #6366f1"></i>
+                    </div>
+                    <span>REST APIs</span>
+                </div>
+
+                <!-- Database -->
+                <div class="skill-card" data-category="database">
+                    <div class="skill-icon-wrapper">
+                        <img src="mysql.png" alt="MySQL logo">
+                    </div>
+                    <span>MySQL</span>
+                </div>
+
+                <div class="skill-card" data-category="database">
+                    <div class="skill-icon-wrapper">
+                        <i data-lucide="database" class="skill-icon-fallback" style="color: #336791"></i>
+                    </div>
+                    <span>PostgreSQL</span>
+                </div>
+
+                <div class="skill-card" data-category="database">
+                    <div class="skill-icon-wrapper">
+                        <i data-lucide="layers" class="skill-icon-fallback" style="color: #47a248"></i>
+                    </div>
+                    <span>MongoDB</span>
+                </div>
+
+                <div class="skill-card" data-category="database">
+                    <div class="skill-icon-wrapper">
+                        <i data-lucide="hard-drive" class="skill-icon-fallback" style="color: #003b57"></i>
+                    </div>
+                    <span>SQLite</span>
+                </div>
+
+                <!-- Tools & Technologies -->
+                <div class="skill-card" data-category="tools">
+                    <div class="skill-icon-wrapper">
+                        <img src="githublogo.jpg" alt="GitHub logo">
+                    </div>
+                    <span>GitHub</span>
+                </div>
+
+                <div class="skill-card" data-category="tools">
+                    <div class="skill-icon-wrapper">
+                        <i data-lucide="code" class="skill-icon-fallback" style="color: #007acc"></i>
+                    </div>
+                    <span>VS Code</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+       PROJECTS SECTION
+       ========================================== -->
+    <section id="projects" style="background: rgba(255, 255, 255, 0.01);">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2>Featured Projects</h2>
+                <p>Showcasing my backend engineering and full-stack development capability</p>
+            </div>
+
+            <div class="projects-grid">
+                <!-- Project: ReuseHub -->
+                <div class="project-card reveal">
+                    <div class="project-image">
+                        <img src="reusehub.png" alt="ReuseHub Donation & Exchange Platform Interface Mockup">
+                        <span class="project-badge">New</span>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">ReuseHub <span><i data-lucide="leaf"
+                                    style="color: var(--success); font-size: 1.1rem; width: auto; height: auto;"></i></span>
+                        </h3>
+                        <p class="project-description">
+                            A community-driven item sharing and donation platform promoting sustainability by reducing
+                            waste and facilitating resource-sharing within local neighborhoods.
+                        </p>
+                        <ul class="project-features">
+                            <li><i data-lucide="check"></i> User Auth & Profile Management</li>
+                            <li><i data-lucide="check"></i> Item Donation Listing System</li>
+                            <li><i data-lucide="check"></i> Request Approval/Rejection Workflow</li>
+                            <li><i data-lucide="check"></i> Real-time User-to-User Messaging</li>
+                            <li><i data-lucide="check"></i> Dashboard for managing operations</li>
+                        </ul>
+                        <div class="project-tech">
+                            <span>Python</span>
+                            <span>Django</span>
+                            <span>SQLite</span>
+                            <span>Bootstrap</span>
+                            <span>JavaScript</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project: Job Insight -->
+                <div class="project-card reveal">
+                    <div class="project-image">
+                        <img src="job.jpeg" alt="Job Insight AI-powered Job Assistant Platform Interface">
+                        <span class="project-badge">Featured</span>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Job Insight <span><i data-lucide="sparkles"
+                                    style="color: #38bdf8; font-size: 1.1rem; width: auto; height: auto;"></i></span>
+                        </h3>
+                        <p class="project-description">
+                            An AI-powered job assistance platform featuring automated processes to expedite job hunting
+                            and resume optimization.
+                        </p>
+                        <ul class="project-features">
+                            <li><i data-lucide="check"></i> Real-time Automated Job Extraction</li>
+                            <li><i data-lucide="check"></i> ATS Resume Analysis & Score Matching</li>
+                            <li><i data-lucide="check"></i> Interactive Support AI Chatbot</li>
+                            <li><i data-lucide="check"></i> Automatic Application Email Generation</li>
+                        </ul>
+                        <div class="project-tech">
+                            <span>FastAPI</span>
+                            <span>Python</span>
+                            <span>PostgreSQL</span>
+                            <span>AI APIs</span>
+                            <span>JavaScript</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project: Musjid Management -->
+                <div class="project-card reveal">
+                    <div class="project-image">
+                        <img src="musjid.png" alt="Musjid Management Web Application Interface">
+                        <span class="project-badge">Completed</span>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Musjid Management</h3>
+                        <p class="project-description">
+                            A centralized administration portal for mosque management, helping communities access
+                            services and timings efficiently.
+                        </p>
+                        <ul class="project-features">
+                            <li><i data-lucide="check"></i> Easy Access to Dynamic Prayer Timings</li>
+                            <li><i data-lucide="check"></i> Community Announcements & Events</li>
+                            <li><i data-lucide="check"></i> Mosque Resource Utilization & Booking</li>
+                            <li><i data-lucide="check"></i> Donation and Expense Tracking Logs</li>
+                        </ul>
+                        <div class="project-tech">
+                            <span>React</span>
+                            <span>Angular</span>
+                            <span>Mongodb</span>
+                            <span>HTML5/CSS3</span>
+                            <span>JavaScript</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+       CERTIFICATIONS SECTION
+       ========================================== -->
+    <section id="certifications">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2>Certifications</h2>
+                <p>Professional courses, workshops, and validations I have completed</p>
+            </div>
+
+            <div class="certifications-grid">
+                <div class="cert-card reveal">
+                    <div class="cert-icon"><i data-lucide="award"></i></div>
+                    <div class="cert-details">
+                        <h4>Problem Solving Through Programming in C</h4>
+                        <p class="cert-issuer">NPTEL</p>
+                        <span class="cert-date">Certified Credential</span>
+                    </div>
+                </div>
+
+                <div class="cert-card reveal">
+                    <div class="cert-icon"><i data-lucide="shield-check"></i></div>
+                    <div class="cert-details">
+                        <h4>MERN-Stack Development</h4>
+                        <p class="cert-issuer">9-Day Development Programme</p>
+                        <span class="cert-date">Hands-on Intensive</span>
+                    </div>
+                </div>
+
+                <div class="cert-card reveal">
+                    <div class="cert-icon"><i data-lucide="bar-chart-3"></i></div>
+                    <div class="cert-details">
+                        <h4>Power BI (Data Visualization)</h4>
+                        <p class="cert-issuer">1-Day Intensive Workshop</p>
+                        <span class="cert-date">BI & Analytics Tooling</span>
+                    </div>
+                </div>
+
+                <div class="cert-card reveal">
+                    <div class="cert-icon"><i data-lucide="brain-circuit"></i></div>
+                    <div class="cert-details">
+                        <h4>AI Tools Productivity</h4>
+                        <p class="cert-issuer">Be10x Hands-on Workshop</p>
+                        <span class="cert-date">AI Application Focus</span>
+                    </div>
+                </div>
+
+                <div class="cert-card reveal">
+                    <div class="cert-icon"><i data-lucide="code-2"></i></div>
+                    <div class="cert-details">
+                        <h4>Python Programming</h4>
+                        <p class="cert-issuer">Sted Council</p>
+                        <span class="cert-date">Course Completion</span>
+                    </div>
+                </div>
+
+                <div class="cert-card reveal">
+                    <div class="cert-icon"><i data-lucide="cpu"></i></div>
+                    <div class="cert-details">
+                        <h4>Image Processing & Machine Learning</h4>
+                        <p class="cert-issuer">Sted Council</p>
+                        <span class="cert-date">Course Completion</span>
+                    </div>
+                </div>
+                <div class="cert-card reveal">
+                    <div class="cert-icon"><i data-lucide="cpu"></i></div>
+                    <div class="cert-details">
+                        <h4>Skill Enrichment Programme</h4>
+                        <p class="cert-issuer">Sted Council</p>
+                        <span class="cert-date">Grade A+ Completed</span>
+                    </div>
+                </div>
+
+
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+       CONTACT SECTION
+       ========================================== -->
+    <section id="contact" style="background: rgba(255, 255, 255, 0.01);">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2>Get In Touch</h2>
+                <p>Have a question or want to work together? Drop me a line!</p>
+            </div>
+
+            <div class="contact-grid">
+                <div class="contact-cards reveal-left">
+                    <!-- Email Card -->
+                    <a href="mailto:khfirdhous@gmail.com" class="contact-info-card" id="contact-card-email">
+                        <div class="contact-info-icon">
+                            <i data-lucide="mail"></i>
+                        </div>
+                        <div class="contact-info-content">
+                            <span>Email Me</span>
+                            <p>khfirdhous@gmail.com</p>
+                        </div>
+                    </a>
+
+                    <!-- LinkedIn Card -->
+                    <a href="https://www.linkedin.com/in/firdhous-kh-b2238b314" target="_blank"
+                        class="contact-info-card" id="contact-card-linkedin">
+                        <div class="contact-info-icon">
+                            <img src="0-1826_linkedin-icon-hd-png-download.png" alt="LinkedIn logo">
+                        </div>
+                        <div class="contact-info-content">
+                            <span>Connect</span>
+                            <p>linkedin.com/in/firdhous-kh-b2238b314</p>
+                        </div>
+                    </a>
+
+                    <!-- GitHub Card -->
+                    <a href="https://github.com/firdhousfiru" target="_blank" class="contact-info-card"
+                        id="contact-card-github">
+                        <div class="contact-info-icon">
+                            <img src="githublogo.jpg" alt="GitHub logo">
+                        </div>
+                        <div class="contact-info-content">
+                            <span>Follow</span>
+                            <p>github.com/firdhousfiru</p>
+                        </div>
+                    </a>
+
+                    <!-- Phone Card -->
+                    <a href="tel:+917902289812" class="contact-info-card" id="contact-card-phone">
+                        <div class="contact-info-icon">
+                            <i data-lucide="phone"></i>
+                        </div>
+                        <div class="contact-info-content">
+                            <span>Call Me</span>
+                            <p>+91 7902 28 9812</p>
+                        </div>
+                    </a>
+                </div>
+
+                <div class="contact-form-container reveal-right">
+                    <h3>Send Message</h3>
+                    <p>Recruiting, consulting, or just saying hello? I'll respond as soon as possible.</p>
+
+                    <form id="contact-form" novalidate>
+                        <div class="form-group">
+                            <input type="text" id="name" name="name" class="form-input" placeholder=" " required>
+                            <label for="name" class="form-label">Full Name</label>
+                            <div class="form-error"></div>
+                        </div>
+
+                        <div class="form-group">
+                            <input type="email" id="email" name="email" class="form-input" placeholder=" " required>
+                            <label for="email" class="form-label">Email Address</label>
+                            <div class="form-error"></div>
+                        </div>
+
+                        <div class="form-group">
+                            <input type="tel" id="phone" name="phone" class="form-input" placeholder=" ">
+                            <label for="phone" class="form-label">Phone Number (Optional)</label>
+                            <div class="form-error"></div>
+                        </div>
+
+                        <div class="form-group">
+                            <textarea id="message" name="message" class="form-input" placeholder=" "
+                                required></textarea>
+                            <label for="message" class="form-label">Your Message</label>
+                            <div class="form-error"></div>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary" style="width: 100%;" id="contact-submit-btn">
+                            Send Message <i data-lucide="send"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+       FOOTER
+       ========================================== -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <a href="#home" class="footer-logo">
+                    Firdhous<span> K H</span>
+                </a>
+                <div class="footer-socials">
+                    <a href="mailto:khfirdhous@gmail.com" class="social-icon" aria-label="Email"><i
+                            data-lucide="mail"></i></a>
+                    <a href="https://www.linkedin.com/in/firdhous-kh-b2238b314" target="_blank" class="social-icon"
+                        aria-label="LinkedIn"><img src="0-1826_linkedin-icon-hd-png-download.png"
+                            alt="LinkedIn logo"></a>
+                    <a href="https://github.com/firdhousfiru" target="_blank" class="social-icon"
+                        aria-label="GitHub"><img src="githublogo.jpg" alt="GitHub logo"></a>
+                </div>
+            </div>
+
+            <ul class="footer-nav">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <p class="copyright">&copy; 2026 Firdhous K H. All rights reserved. Created with passion & vanilla CSS.</p>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="back-to-top" class="back-to-top" aria-label="Back to Top">
+        <i data-lucide="arrow-up"></i>
+    </button>
+
+    <!-- Lucide Icons CDN -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <!-- Script -->
+    <script src="script.js"></script>
+</body>
+
+</html>
